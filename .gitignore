@@ -1,0 +1,15 @@
+# Buildroot: excluir todo excepto la config
+buildroot/output/
+buildroot/dl/
+buildroot/.git/
+
+# Compiladores y binarios generados
+apps/*.o
+apps/hello_embedded
+scripts/__pycache__/
+*.pyc
+
+# Archivos temporales
+*.log
+build.log
+buildroot/
